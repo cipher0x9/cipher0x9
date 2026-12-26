@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="184" viewBox="0 0 960 184" role="img" aria-labelledby="title">
+  <title id="title">Cypher Monkey in reflective glasses between teal and violet signal waves</title>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".38">
+      <stop stop-color="#d2faf2"/><stop offset=".28" stop-color="#e4f5ff"/>
+      <stop offset=".56" stop-color="#eeeaff"/><stop offset=".82" stop-color="#ffe3ef"/><stop offset="1" stop-color="#fff1ce"/>
+    </linearGradient>
+    <linearGradient id="spectrum">
+      <stop stop-color="#42cbb4"/><stop offset=".23" stop-color="#62b9ff"/>
+      <stop offset=".48" stop-color="#ac8afb"/><stop offset=".74" stop-color="#ff8fbf"/><stop offset="1" stop-color="#ffc164"/>
+    </linearGradient>
+    <linearGradient id="shell" x2=".3" y2="1">
+      <stop stop-color="#e6dbff"/><stop offset=".55" stop-color="#b6b4ff"/><stop offset="1" stop-color="#86dfea"/>
+    </linearGradient>
+    <g id="lens" stroke="currentColor">
+      <path d="M-48-16H-6L-9 4Q-10 13-20 13H-33Q-41 13-44 4Z" fill="#385488" stroke-width="4"/>
+      <path d="M-42-11h29L-38 4Z" fill="currentColor" opacity=".3"/>
+      <path d="M-35-9l-5 7m13-7L-37 5" stroke="#fff" stroke-width="2" opacity=".85"/>
+    </g>
+    <g id="mascot" stroke-linejoin="round">
+    <g fill="url(#shell)" stroke-width="3">
+      <circle cx="-61" r="23" stroke="#226d87"/>
+      <circle cx="61" r="23" stroke="#75458a"/>
+      <path d="M-72 5a12 12 0 0 1 19-14M72 5A12 12 0 0 0 53-9" stroke="#453970"/>
+      <path d="M-59 0Q-62-44-21-55L-28-66L-4-60L-8-72L19-57Q61-47 59 0Q56 40 35 48Q0 78-35 48Q-56 40-59 0Z" stroke="#453970"/>
+    </g>
+    <path d="M0-24C-33-53-66-11-36 14C-53 60 53 60 36 14C66-11 33-53 0-24Z" fill="#ffecd9"/>
+    <path d="M-49-9H49" stroke="#160e38" stroke-width="7"/>
+    <use xlink:href="#lens" color="#226d87"/>
+    <use xlink:href="#lens" color="#75458a" transform="scale(-1 1)"/>
+    <path d="M-7 17l3 2m11-2-3 2M-16 28Q0 42 16 28" fill="none" stroke="#231649" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="orbit">
+      <circle r="105" fill="white" fill-opacity=".8" stroke="url(#spectrum)" stroke-width="4"/>
+      <circle r="96" fill="none" stroke="#9483d0" stroke-dasharray="1 5" stroke-width="3"/>
+      <g transform="rotate(-19)">
+        <ellipse rx="156" ry="45" fill="none" stroke="url(#spectrum)" stroke-width="3"/>
+        <circle cx="-156" r="7" fill="#50cabb" stroke="white" stroke-width="3"/>
+        <circle cx="156" r="9" fill="#ffae72" stroke="white" stroke-width="3"/>
+      </g>
+      <use xlink:href="#mascot"/>
+    </g>
+    <path id="wave" d="M24 92H89q9 0 15-10t15 10t17 0
+      C151 61 155 164 174 92S198 26 216 92S240 150 254 92
+      S274 59 286 92S304 111 314 92S327 92 340 92H379"/>
+    <g id="wing" fill="none" stroke="currentColor">
+      <path d="M12 32V12H32M12 152v20h20" stroke-width="3"/>
+      <path d="M0 133H398M0 142H414M0 157H431M0 178H454
+        M300 133L0 175M324 133L103 184M348 133L225 184M372 133L319 184M396 133L390 184" opacity=".28"/>
+      <path d="M48 62h61l26-26h130l31 31h55l22-22h27M270 121h62l12-12h35" opacity=".45"/>
+      <circle cx="48" cy="62" r="3"/><circle cx="270" cy="121" r="3"/>
+      <use xlink:href="#wave" transform="translate(0 184) scale(1 -1)" opacity=".32"/>
+      <use xlink:href="#wave" stroke-width="2.8"/>
+      <circle cx="385" cy="92" r="6" stroke-width="2"/>
+      <path d="M357 78l7 14-7 14M346 78l7 14-7 14" stroke-width="2"/>
+      <path fill="white" stroke="none" d="M81 22l1 5 5 1-5 1-1 5-1-5-5-1 5-1zM312 26h2v2h-2zM53 109h2v2h-2zM161 17h2v2h-2zM366 31h2v2h-2z"/>
+    </g>
+    <clipPath id="frame"><rect width="960" height="184" rx="24"/></clipPath>
+  </defs>
+  <rect width="960" height="184" rx="24" fill="url(#sky)"/>
+  <g clip-path="url(#frame)">
+    <use xlink:href="#wing" color="#218098"/>
+    <use xlink:href="#wing" color="#8657ad" transform="translate(960 0) scale(-1 1)"/>
+  </g>
+  <use xlink:href="#orbit" transform="translate(480 92) scale(.82)"/>
+</svg>

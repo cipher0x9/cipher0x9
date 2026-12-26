@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Cypher Monkey">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Cypher Monkey · Lifelong student · AI builder · @cipher0x9">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff7ea"/><stop offset="1" stop-color="#ffe3f4"/></linearGradient>
 <linearGradient id="tx" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"><animate attributeName="stop-color" values="#ffb347;#ff5fd2;#5fe3ff;#ffb347" dur="8s" repeatCount="indefinite"/></stop><stop offset="1" stop-color="#ff5fd2"><animate attributeName="stop-color" values="#ff5fd2;#5fe3ff;#ffb347;#ff5fd2" dur="8s" repeatCount="indefinite"/></stop></linearGradient>
@@ -27,6 +27,6 @@
 <text x="60" y="80" font-size="46" class="t" opacity="0.9">🐵</text>
 <text x="60" y="160" font-size="58" class="t" fill="#2a1747" filter="url(#blur)" opacity="0.35">Cypher Monkey</text>
 <text x="60" y="160" font-size="58" class="t" fill="url(#tx)">Cypher Monkey</text>
-<text x="62" y="205" font-size="24" fill="#6a4a9c" font-family="Segoe UI,Helvetica,Arial,sans-serif">Lifelong student · AI builder · @Cypher0x9</text>
+<text x="62" y="205" font-size="24" fill="#6a4a9c" font-family="Segoe UI,Helvetica,Arial,sans-serif">Lifelong student · AI builder · @cipher0x9</text>
 <rect x="62" y="225" width="220" height="5" rx="3" fill="url(#tx)"><animate attributeName="width" values="60;320;60" dur="4s" begin="0s" repeatCount="indefinite"/></rect>
 </svg>
