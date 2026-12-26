@@ -1,6 +1,6 @@
 <picture>
-  <source media="(min-width: 601px)" srcset="assets/banner_profile.svg">
-  <img src="assets/banner_profile_mobile.svg" width="100%" alt="Cypher Monkey mascot in reflective glasses inside a pastel rainbow orbit. Lifelong student · AI builder. @cipher0x9 · learning in the open">
+  <source media="(min-width: 601px)" srcset="https://raw.githubusercontent.com/cipher0x9/cipher0x9/4d376ef3b415de7f70cb804f377eee8249628d55/assets/banner_profile.svg">
+  <img src="https://raw.githubusercontent.com/cipher0x9/cipher0x9/4d376ef3b415de7f70cb804f377eee8249628d55/assets/banner_profile_mobile.svg" width="100%" alt="Cypher Monkey mascot in reflective glasses inside a pastel rainbow orbit. Lifelong student · AI builder. @cipher0x9 · learning in the open">
 </picture>
 
 # Hi, I’m Cypher Monkey
