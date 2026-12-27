@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-label="Hi, I&#39;m Cypher Monkey — Lifelong student building 99 free AI, voice, CCaaS, FDE &amp; applied-science labs.">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="32%" stop-color="#F0F8FF"/>
+      <stop offset="68%" stop-color="#F0FCF6"/>
+      <stop offset="100%" stop-color="#FFF2F8"/>
+    </linearGradient>
+    <linearGradient id="prism" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFB3C7">
+        <animate attributeName="stop-color" values="#FFB3C7;#B5DEFF;#D9C8FF;#FFB3C7" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="25%" stop-color="#FFD3A8">
+        <animate attributeName="stop-color" values="#FFD3A8;#D9C8FF;#B8F0D2;#FFD3A8" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#FFF1A6"/>
+      <stop offset="75%" stop-color="#B8F0D2">
+        <animate attributeName="stop-color" values="#B8F0D2;#FFB3C7;#B5DEFF;#B8F0D2" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#D9C8FF">
+        <animate attributeName="stop-color" values="#D9C8FF;#FFD3A8;#FFB3C7;#D9C8FF" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <radialGradient id="auroraA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B5DEFF" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#B5DEFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFB3C7" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFB3C7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#B8F0D2" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#B8F0D2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="auroraD" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF1A6" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#FFF1A6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1F2A44" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .spin-slow { transform-origin: 942px 144px; animation: spin 24s linear infinite; }
+      .spin-rev  { transform-origin: 942px 144px; animation: spinRev 30s linear infinite; }
+      .drift-a   { animation: driftA 14s ease-in-out infinite alternate; }
+      .drift-b   { animation: driftB 16s ease-in-out infinite alternate; }
+      .pulse-dot { animation: pulse 3s ease-in-out infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes spinRev { to { transform: rotate(-360deg); } }
+      @keyframes driftA { from { transform: translate(0,0); } to { transform: translate(28px,-16px); } }
+      @keyframes driftB { from { transform: translate(0,0); } to { transform: translate(-24px,18px); } }
+      @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
+    }
+  </style>
+
+  <!-- Animated prism outer frame -->
+  <rect x="3" y="3" width="1114" height="294" rx="28" fill="url(#prism)"/>
+  <rect x="8" y="8" width="1104" height="284" rx="24" fill="url(#bg)"/>
+  <rect x="8" y="8" width="1104" height="284" rx="24" fill="url(#grid)"/>
+
+  <!-- Drifting sunlit pastel aurora mesh -->
+  <circle class="drift-a" cx="220" cy="40" r="220" fill="url(#auroraB)"/>
+  <circle class="drift-b" cx="620" cy="280" r="230" fill="url(#auroraC)"/>
+  <circle class="drift-a" cx="940" cy="110" r="240" fill="url(#auroraA)"/>
+  <circle class="drift-b" cx="1010" cy="250" r="170" fill="url(#auroraD)"/>
+
+  <!-- Right Orbital Telemetry Core -->
+  <g fill="none">
+    <g class="spin-slow">
+      <ellipse cx="942" cy="144" rx="134" ry="56" transform="rotate(-18 942 144)" stroke="#5B4BDB" stroke-opacity="0.28" stroke-width="1.8"/>
+      <circle cx="815" cy="176" r="6" fill="#5B4BDB"/>
+      <circle cx="1068" cy="112" r="5" fill="#1E824C"/>
+    </g>
+    <g class="spin-rev">
+      <ellipse cx="942" cy="144" rx="116" ry="48" transform="rotate(22 942 144)" stroke="#0284C7" stroke-opacity="0.26" stroke-width="1.5" stroke-dasharray="7 6"/>
+      <circle cx="848" cy="96" r="5.5" fill="#F59E0B"/>
+      <circle cx="1034" cy="196" r="5" fill="#EC4899"/>
+    </g>
+    <circle cx="942" cy="144" r="76" fill="#FFFFFF" fill-opacity="0.93" stroke="url(#prism)" stroke-width="5"/>
+    <!-- Radial progress arc (15 live + 21 sprint overlay) -->
+    <circle cx="942" cy="144" r="64" stroke="#E8EDF5" stroke-width="7"/>
+    <circle cx="942" cy="144" r="64" stroke="#1E824C" stroke-width="7" stroke-dasharray="62 340" stroke-linecap="round" transform="rotate(-90 942 144)"/>
+    <circle cx="942" cy="144" r="64" stroke="#3B5BDB" stroke-width="7" stroke-dasharray="85 317" stroke-dashoffset="-64" stroke-linecap="round" transform="rotate(-90 942 144)"/>
+  </g>
+  <text x="942" y="138" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="44" font-weight="800" fill="#1F2A44">99</text>
+  <text x="942" y="159" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.2" fill="#4A5470">2027 SPRINT</text>
+  <text x="942" y="176" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#1E824C">15 LIVE · 21 SPRINT</text>
+
+  <!-- Floating mini glass badge -->
+  <rect x="852" y="246" width="180" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.92" stroke="#D9C8FF" stroke-width="1.3"/>
+  <circle class="pulse-dot" cx="868" cy="259" r="4.5" fill="#1E824C"/>
+  <text x="880" y="263" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#1F2A44">115 VERIFIED GH REPOS</text>
+
+  <!-- Left Content -->
+  <rect x="44" y="34" width="380" height="30" rx="15" fill="#FFFFFF" fill-opacity="0.95" stroke="#D9C8FF" stroke-width="1.4"/>
+  <circle class="pulse-dot" cx="63" cy="49" r="5" fill="#1E824C"/>
+  <text x="77" y="53.5" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="0.6" fill="#1F2A44">@CIPHER0X9 · NEW JERSEY · OPEN BUILDER</text>
+
+  <text x="44" y="122" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1.4" fill="#1F2A44">Hi, I&#39;m Cypher Monkey</text>
+  <text x="44" y="160" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="17.5" font-weight="500" fill="#4A5470">Lifelong student building 99 free AI, voice, CCaaS, FDE &amp; applied-science labs.</text>
+
+  <!-- Shimmering rainbow rule -->
+  <rect x="44" y="182" width="490" height="7" rx="3.5" fill="url(#prism)"/>
+
+  <!-- Feature Pills -->
+  <g>
+      <rect x="44" y="220" width="144" height="32" rx="16" fill="#E6EEFF" stroke="#9AB3F5" stroke-width="1.4"/>
+      <text x="116" y="240.5" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F2A44">Omnichannel</text>
+    </g>
+    <g>
+      <rect x="200" y="220" width="144" height="32" rx="16" fill="#DDF7E8" stroke="#7CD4A6" stroke-width="1.4"/>
+      <text x="272" y="240.5" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F2A44">FDE &amp; Sci</text>
+    </g>
+    <g>
+      <rect x="356" y="220" width="144" height="32" rx="16" fill="#FFF3D6" stroke="#F4C96B" stroke-width="1.4"/>
+      <text x="428" y="240.5" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F2A44">Anthropic</text>
+    </g>
+    <g>
+      <rect x="512" y="220" width="144" height="32" rx="16" fill="#F3E8FF" stroke="#C4A7F5" stroke-width="1.4"/>
+      <text x="584" y="240.5" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F2A44">OpenAI &amp; xAI</text>
+    </g>
+    <g>
+      <rect x="668" y="220" width="144" height="32" rx="16" fill="#FFE8F0" stroke="#F4A2BE" stroke-width="1.4"/>
+      <text x="740" y="240.5" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="11.2" font-weight="700" fill="#1F2A44">Cloud &amp; Qiskit</text>
+    </g>
+
+  <text x="44" y="274" font-family="ui-monospace, monospace" font-size="10.2" fill="#4A5470">AMERICAS · EMEA · APAC · LOCAL OFFLINE · WEBRTC EDGE · SPACE TELEMETRY · ALWAYS FREE</text>
+</svg>
